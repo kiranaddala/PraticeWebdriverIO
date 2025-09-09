@@ -1,5 +1,4 @@
-import BasePage from "./base.page.js"; // relative path from contact-us.page.js
-
+import BasePage from "./base.page.js"; 
 class ContactUsPage extends BasePage {
     open() {
         return super.open("Contact-Us/contactus.html");

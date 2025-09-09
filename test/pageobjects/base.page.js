@@ -1,5 +1,5 @@
 export default class BasePage {
     open (path) {
-        return browser.url(`http://www.webdriveruniversity.com/${path}`); //http://www.webdriveruniversity.com/${path}`);
+        return browser.url(`http://www.webdriveruniversity.com/${path}`); 
     }
 }

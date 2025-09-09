@@ -1,5 +1,5 @@
 import allureReporter from "@wdio/allure-reporter";
-import ContactUsPage from "../pageobjects/contact-us.page.js"; // correct relative path
+import ContactUsPage from "../pageobjects/contact-us.page.js"; 
 
 describe("webdriveruniversity - contact us page", function () {
 
